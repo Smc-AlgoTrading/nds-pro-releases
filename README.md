@@ -4,6 +4,9 @@ Official compiled binary releases for **NDS Pro Suite (`v6.25.32`)** by [SMC Alg
 
 > **Edition Policy:** This public release is strictly **Analytical / Manual (No Auto-Trade)** and requires **no license key**.
 
+## Preview
+![NDS Pro Suite v6.25.32 — Market Structure & Radar](https://smcalgotrading.com/assets/img/hero-screen-nds.webp)
+
 ## Download Latest Version (`v6.25.32` · FREE)
 - **Full Package (ZIP):** [Download NDS_Pro_v6.25.32.zip](https://github.com/Smc-AlgoTrading/nds-pro-releases/releases/latest/download/NDS_Pro_v6.25.32.zip)
 - **Pure Indicator:** [NDS_Pro_Indicator.ex5](https://github.com/Smc-AlgoTrading/nds-pro-releases/releases/latest/download/NDS_Pro_Indicator.ex5)
